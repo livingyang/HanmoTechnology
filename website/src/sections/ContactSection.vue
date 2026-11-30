@@ -16,7 +16,7 @@ const contacts: ContactItem[] = [
   },
   {
     label: 'COMPANY SITE',
-    value: 'livingyang.github.io/HanmoTechnology',
+    value: 'hanmo-tech.com',
     href: '#hero',
   },
   {

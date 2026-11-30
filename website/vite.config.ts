@@ -1,10 +1,9 @@
 import { defineConfig } from 'vite'
 import vue from '@vitejs/plugin-vue'
 
-// Hub Pages 默认域: https://livingyang.github.io/HanmoTechnology/
-// 子路径部署必须显式声明 base，否则 JS / CSS / assets 全部 404。
+// 相对路径 base：同时兼容 github.io 子路径与自定义域名根路径部署。
 export default defineConfig({
-  base: '/HanmoTechnology/',
+  base: './',
   plugins: [vue()],
   server: {
     port: 5173,
